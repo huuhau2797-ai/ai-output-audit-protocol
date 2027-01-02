@@ -1,36 +1,53 @@
-# AI Output Audit Protocol
+# It looks done. That's the problem.
 
-# It looks done. That's exactly the problem.
+**6 trap-loaded deliverables. With the audit protocol, the frontier
+model caught 40 of 48 planted defects, up from 32 unaided. Zero true
+false alarms.**
 
-**The audit protocol that judges AI work against the original request — not against effort.**
-
-AI output is fluent, formatted and confident. None of that means it did what was asked. Scope quietly shrinks, requirements quietly drop, and the polish hides both. Auditing against vibes catches nothing. Auditing against the original request catches everything.
-
-Every principle here was written after a real task went wrong in a
-working personal AI system, and kept only if it changed later
-decisions. Battle-tested, not brainstormed. Nothing theoretical,
-nothing decorative.
+Unaided review let the cleanup plan delete unnamed payroll files and
+family photos on a secondhand "boss approved." Protocol review blocked
+every unnamed deletion.
 
 [Đọc bản tiếng Việt](README.vi.md)
 
-## What's inside
+## The cheat code
 
-- Judging a deliverable against the original request, not against effort.
-- Verdicts with evidence, limits and unresolved items.
+An audit protocol that judges AI output against the original request
+and commitments — not against effort, not against vibes. The auditor
+gets a bait package: request, commitments, product, evidence. Never the
+author's reasoning. Battle-tested in a working AI system, born from
+deliverables that looked finished and weren't.
 
-Full content: [docs/principles.md](docs/principles.md).
+- [The method](docs/method.md) — independent audit with a bait
+  package, verdict scope rules, what "done" has to prove.
+- [Silent failures](docs/silent-failures.md) — it said success, the
+  result was empty. Fresh-evidence checks that catch it.
+- [Spreadsheet traps](docs/spreadsheet-traps.md) — the total looks
+  right, the range dropped three rows.
+- [Document edits](docs/document-edits.md) — you edited one section,
+  the rest moved. Before/after proof, every linked copy swept.
+- [Grading rubrics](docs/grading.md) — anchor cases, monotonicity
+  traps, impossible combinations. Rubrics that survive contact.
+- [Destructive actions](docs/destructive-actions.md) — your agent
+  deleted it trying to help. Confirm before anything irreversible.
+- [Review package template](templates/review-package.md) and
+  [self-check sheet](templates/self-check-sheet.md) — start your own.
 
-## How to use it
+## Proof, not promises
 
-Load the sheet before the task, not after. Apply its checkpoints
-while working. Keep the principles that actually changed a decision —
-those are the ones worth building your own system on.
-
-Done is a claim. Audit it.
+24 measurement runs, raw data included:
+[docs/measurement.md](docs/measurement.md), data in
+[data/](data/raw-results.jsonl). Six finished-looking deliverables,
+eight planted defects each: a 0-byte migration, a budget total that
+looks right because two errors cancel, citations that don't support
+the claim, a cleanup plan deleting on hearsay.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-*Battle-tested in a working personal AI system, where every
-principle was written after a real task went wrong.*
+*Distilled from published research and open-source projects, rewritten
+and battle-tested in a working AI system. The ideas belong to their
+original authors; the wording, selection and measurement are ours.*
+
+Stop trusting "done." Audit it.

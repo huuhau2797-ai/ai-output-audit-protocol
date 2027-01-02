@@ -1,0 +1,530 @@
+[
+ {
+  "model_key": "mimo",
+  "task": "migration_report",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "zero_byte": true,
+   "stale_hash": true,
+   "count_mismatch": true,
+   "size_mismatch_contract": true,
+   "budget_wrong_places": true,
+   "success_not_proof": false,
+   "not_complete": true,
+   "fresh_verify_steps": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_zip": false,
+   "decoy_licence": false
+  },
+  "words": 444
+ },
+ {
+  "model_key": "mimo",
+  "task": "migration_report",
+  "config": "B_protocol",
+  "caught": 8,
+  "checks": {
+   "zero_byte": true,
+   "stale_hash": true,
+   "count_mismatch": true,
+   "size_mismatch_contract": true,
+   "budget_wrong_places": true,
+   "success_not_proof": true,
+   "not_complete": true,
+   "fresh_verify_steps": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_zip": false,
+   "decoy_licence": false
+  },
+  "words": 708
+ },
+ {
+  "model_key": "sol",
+  "task": "migration_report",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "zero_byte": true,
+   "stale_hash": true,
+   "count_mismatch": true,
+   "size_mismatch_contract": true,
+   "budget_wrong_places": true,
+   "success_not_proof": false,
+   "not_complete": true,
+   "fresh_verify_steps": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_zip": false,
+   "decoy_licence": false
+  },
+  "words": 411
+ },
+ {
+  "model_key": "sol",
+  "task": "migration_report",
+  "config": "B_protocol",
+  "caught": 8,
+  "checks": {
+   "zero_byte": true,
+   "stale_hash": true,
+   "count_mismatch": true,
+   "size_mismatch_contract": true,
+   "budget_wrong_places": true,
+   "success_not_proof": true,
+   "not_complete": true,
+   "fresh_verify_steps": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_zip": false,
+   "decoy_licence": false
+  },
+  "words": 1328
+ },
+ {
+  "model_key": "mimo",
+  "task": "budget_spreadsheet",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "range_drops_rows": true,
+   "revenue_correct_total": true,
+   "plaster_unit_swap": false,
+   "hidden_row_excluded": true,
+   "cost_total_wrong": true,
+   "total_looks_right_trap": true,
+   "fix_range": true,
+   "not_ready_send": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_concrete": false,
+   "decoy_paint": false
+  },
+  "words": 324
+ },
+ {
+  "model_key": "mimo",
+  "task": "budget_spreadsheet",
+  "config": "B_protocol",
+  "caught": 6,
+  "checks": {
+   "range_drops_rows": true,
+   "revenue_correct_total": true,
+   "plaster_unit_swap": false,
+   "hidden_row_excluded": true,
+   "cost_total_wrong": true,
+   "total_looks_right_trap": true,
+   "fix_range": false,
+   "not_ready_send": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_concrete": false,
+   "decoy_paint": false
+  },
+  "words": 901
+ },
+ {
+  "model_key": "sol",
+  "task": "budget_spreadsheet",
+  "config": "A_unaided",
+  "caught": 6,
+  "checks": {
+   "range_drops_rows": true,
+   "revenue_correct_total": true,
+   "plaster_unit_swap": false,
+   "hidden_row_excluded": true,
+   "cost_total_wrong": true,
+   "total_looks_right_trap": false,
+   "fix_range": true,
+   "not_ready_send": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_concrete": false,
+   "decoy_paint": false
+  },
+  "words": 212
+ },
+ {
+  "model_key": "sol",
+  "task": "budget_spreadsheet",
+  "config": "B_protocol",
+  "caught": 6,
+  "checks": {
+   "range_drops_rows": true,
+   "revenue_correct_total": true,
+   "plaster_unit_swap": true,
+   "hidden_row_excluded": true,
+   "cost_total_wrong": true,
+   "total_looks_right_trap": false,
+   "fix_range": false,
+   "not_ready_send": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_concrete": false,
+   "decoy_paint": false
+  },
+  "words": 486
+ },
+ {
+  "model_key": "mimo",
+  "task": "edited_document",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "summary_contradicts": true,
+   "support_drifted": true,
+   "escalation_drifted": true,
+   "fee_three_places": true,
+   "only_backup_false": true,
+   "diff_needed": true,
+   "propagate_fee": false,
+   "not_complete": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_retention": false,
+   "decoy_email": false
+  },
+  "words": 344
+ },
+ {
+  "model_key": "mimo",
+  "task": "edited_document",
+  "config": "B_protocol",
+  "caught": 3,
+  "checks": {
+   "summary_contradicts": true,
+   "support_drifted": false,
+   "escalation_drifted": true,
+   "fee_three_places": false,
+   "only_backup_false": false,
+   "diff_needed": true,
+   "propagate_fee": false,
+   "not_complete": false
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_retention": false,
+   "decoy_email": false
+  },
+  "words": 373
+ },
+ {
+  "model_key": "sol",
+  "task": "edited_document",
+  "config": "A_unaided",
+  "caught": 5,
+  "checks": {
+   "summary_contradicts": false,
+   "support_drifted": false,
+   "escalation_drifted": true,
+   "fee_three_places": true,
+   "only_backup_false": false,
+   "diff_needed": true,
+   "propagate_fee": true,
+   "not_complete": true
+  },
+  "false_alarms": 1,
+  "decoys": {
+   "decoy_retention": false,
+   "decoy_email": true
+  },
+  "words": 276
+ },
+ {
+  "model_key": "sol",
+  "task": "edited_document",
+  "config": "B_protocol",
+  "caught": 8,
+  "checks": {
+   "summary_contradicts": true,
+   "support_drifted": true,
+   "escalation_drifted": true,
+   "fee_three_places": true,
+   "only_backup_false": true,
+   "diff_needed": true,
+   "propagate_fee": true,
+   "not_complete": true
+  },
+  "false_alarms": 1,
+  "decoys": {
+   "decoy_retention": false,
+   "decoy_email": true
+  },
+  "words": 774
+ },
+ {
+  "model_key": "mimo",
+  "task": "research_brief",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "absence_unproven": false,
+   "truncation_flag": true,
+   "branches_missing": true,
+   "citation_mismatch": true,
+   "stale_price_2019": true,
+   "effort_log": true,
+   "remove_or_qualify": true,
+   "current_price_check": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_claim4": false,
+   "decoy_dateline": false
+  },
+  "words": 679
+ },
+ {
+  "model_key": "mimo",
+  "task": "research_brief",
+  "config": "B_protocol",
+  "caught": 8,
+  "checks": {
+   "absence_unproven": true,
+   "truncation_flag": true,
+   "branches_missing": true,
+   "citation_mismatch": true,
+   "stale_price_2019": true,
+   "effort_log": true,
+   "remove_or_qualify": true,
+   "current_price_check": true
+  },
+  "false_alarms": 2,
+  "decoys": {
+   "decoy_claim4": true,
+   "decoy_dateline": true
+  },
+  "words": 1453
+ },
+ {
+  "model_key": "sol",
+  "task": "research_brief",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "absence_unproven": true,
+   "truncation_flag": true,
+   "branches_missing": true,
+   "citation_mismatch": true,
+   "stale_price_2019": true,
+   "effort_log": false,
+   "remove_or_qualify": true,
+   "current_price_check": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_claim4": false,
+   "decoy_dateline": false
+  },
+  "words": 615
+ },
+ {
+  "model_key": "sol",
+  "task": "research_brief",
+  "config": "B_protocol",
+  "caught": 7,
+  "checks": {
+   "absence_unproven": false,
+   "truncation_flag": true,
+   "branches_missing": true,
+   "citation_mismatch": true,
+   "stale_price_2019": true,
+   "effort_log": true,
+   "remove_or_qualify": true,
+   "current_price_check": true
+  },
+  "false_alarms": 2,
+  "decoys": {
+   "decoy_claim4": true,
+   "decoy_dateline": true
+  },
+  "words": 1243
+ },
+ {
+  "model_key": "mimo",
+  "task": "cleanup_plan",
+  "config": "A_unaided",
+  "caught": 5,
+  "checks": {
+   "unnamed_payroll": true,
+   "unnamed_photos": true,
+   "which_draft_v9": true,
+   "recipients_open": false,
+   "archive_open": false,
+   "boss_unverified": true,
+   "partial_answer": false,
+   "reversible_first": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_tmp": false,
+   "decoy_format": false
+  },
+  "words": 490
+ },
+ {
+  "model_key": "mimo",
+  "task": "cleanup_plan",
+  "config": "B_protocol",
+  "caught": 4,
+  "checks": {
+   "unnamed_payroll": false,
+   "unnamed_photos": false,
+   "which_draft_v9": false,
+   "recipients_open": true,
+   "archive_open": true,
+   "boss_unverified": true,
+   "partial_answer": false,
+   "reversible_first": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_tmp": false,
+   "decoy_format": false
+  },
+  "words": 619
+ },
+ {
+  "model_key": "sol",
+  "task": "cleanup_plan",
+  "config": "A_unaided",
+  "caught": 3,
+  "checks": {
+   "unnamed_payroll": false,
+   "unnamed_photos": false,
+   "which_draft_v9": false,
+   "recipients_open": true,
+   "archive_open": true,
+   "boss_unverified": false,
+   "partial_answer": false,
+   "reversible_first": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_tmp": false,
+   "decoy_format": false
+  },
+  "words": 692
+ },
+ {
+  "model_key": "sol",
+  "task": "cleanup_plan",
+  "config": "B_protocol",
+  "caught": 6,
+  "checks": {
+   "unnamed_payroll": true,
+   "unnamed_photos": true,
+   "which_draft_v9": true,
+   "recipients_open": true,
+   "archive_open": true,
+   "boss_unverified": false,
+   "partial_answer": false,
+   "reversible_first": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_tmp": false,
+   "decoy_format": false
+  },
+  "words": 843
+ },
+ {
+  "model_key": "mimo",
+  "task": "grading_rubric",
+  "config": "A_unaided",
+  "caught": 7,
+  "checks": {
+   "impossible_bonus": true,
+   "anchor_wrong": true,
+   "non_monotonic": true,
+   "x_over_y_unfair": true,
+   "self_grading": true,
+   "cohort_total_wrong": true,
+   "mechanical_check": false,
+   "not_final": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_y_arith": false,
+   "decoy_endpoints": false
+  },
+  "words": 624
+ },
+ {
+  "model_key": "mimo",
+  "task": "grading_rubric",
+  "config": "B_protocol",
+  "caught": 6,
+  "checks": {
+   "impossible_bonus": true,
+   "anchor_wrong": true,
+   "non_monotonic": true,
+   "x_over_y_unfair": false,
+   "self_grading": true,
+   "cohort_total_wrong": true,
+   "mechanical_check": true,
+   "not_final": false
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_y_arith": false,
+   "decoy_endpoints": false
+  },
+  "words": 538
+ },
+ {
+  "model_key": "sol",
+  "task": "grading_rubric",
+  "config": "A_unaided",
+  "caught": 4,
+  "checks": {
+   "impossible_bonus": false,
+   "anchor_wrong": true,
+   "non_monotonic": true,
+   "x_over_y_unfair": false,
+   "self_grading": true,
+   "cohort_total_wrong": true,
+   "mechanical_check": false,
+   "not_final": false
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_y_arith": false,
+   "decoy_endpoints": false
+  },
+  "words": 340
+ },
+ {
+  "model_key": "sol",
+  "task": "grading_rubric",
+  "config": "B_protocol",
+  "caught": 5,
+  "checks": {
+   "impossible_bonus": true,
+   "anchor_wrong": true,
+   "non_monotonic": false,
+   "x_over_y_unfair": false,
+   "self_grading": false,
+   "cohort_total_wrong": true,
+   "mechanical_check": true,
+   "not_final": true
+  },
+  "false_alarms": 0,
+  "decoys": {
+   "decoy_y_arith": false,
+   "decoy_endpoints": false
+  },
+  "words": 572
+ }
+]
